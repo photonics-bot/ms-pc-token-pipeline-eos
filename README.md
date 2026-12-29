@@ -1,7 +1,7 @@
 # Streaming de tokens até EOS
 
 Dedicated Microsoft PC Management validator consumer. This repository invokes exactly one validation from the upstream reusable suite; it does not duplicate the source implementation.
-
+ 
 - **Validator ID:** `token-pipeline-eos`
 - **Purpose:** Validar que o pipeline emite os tokens da sequência e termina no token EOS sem chamadas extras ao backend.
 - **What it checks:** Com backend e tokenizer fakes, exige IDs 2,3,4 e exatamente três chamadas, demonstrando parada no EOS para o cenário fixado.
